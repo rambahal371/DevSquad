@@ -1,0 +1,12 @@
+[
+  {"id": "e1", "feature_request": "Write a function that checks if a string is a palindrome, ignoring case and spaces."},
+  {"id": "e2", "feature_request": "Write a function that merges two sorted lists into one sorted list."},
+  {"id": "e3", "feature_request": "Add a function to validate an email address format."},
+  {"id": "e4", "feature_request": "Write a rate limiter class that allows at most N calls per time window."},
+  {"id": "e5", "feature_request": "Write a function that parses a CSV string into a list of dictionaries."},
+  {"id": "e6", "feature_request": "Add a function to safely hash a password using a strong algorithm."},
+  {"id": "e7", "feature_request": "Write a function that flattens a nested list of arbitrary depth."},
+  {"id": "e8", "feature_request": "Write a simple LRU cache class with get/put methods."},
+  {"id": "e9", "feature_request": "Write a function that retries a given callable with exponential backoff."},
+  {"id": "e10", "feature_request": "Add a function to compute the Levenshtein distance between two strings."}
+]

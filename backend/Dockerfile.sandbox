@@ -1,0 +1,10 @@
+# The sandbox executor runs generated code with --network none for security,
+# which means pytest CANNOT be pip-installed at container runtime — it has to
+# already be in the image. Build this once:
+#
+#   docker build -t devsquad-sandbox -f Dockerfile.sandbox .
+#
+# executor.py uses the "devsquad-sandbox" image instead of raw python:3.11-slim.
+
+FROM python:3.11-slim
+RUN pip install --no-cache-dir pytest==8.3.3

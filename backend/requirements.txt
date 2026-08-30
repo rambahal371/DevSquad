@@ -1,0 +1,43 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# Database
+sqlalchemy==2.0.35
+psycopg[binary]==3.2.3
+pgvector==0.3.5
+alembic==1.13.3
+
+# LLM access
+openai==1.51.0
+tenacity==9.0.0
+
+# Orchestration
+langgraph==1.2.11
+# NOTE: this version is load-bearing — langgraph==1.2.11 requires
+# langgraph-checkpoint>=4.1.0,<5.0.0, and only langgraph-checkpoint-postgres>=3.0.0
+# depends on a langgraph-checkpoint version in that range (2.0.x depends on
+# langgraph-checkpoint<3.0.0, which conflicts). Verified with a clean
+# `pip install -r requirements.txt` in a fresh virtualenv — 2.0.24 (an
+# earlier version of this file) fails outright with a ResolutionImpossible
+# error on this exact conflict; 3.1.2 installs cleanly.
+langgraph-checkpoint-postgres==3.1.2
+
+# Task queue
+celery==5.4.0
+redis==5.1.1
+
+# Observability (optional — only activates if LANGFUSE_PUBLIC_KEY/LANGFUSE_SECRET_KEY
+# are set in .env; safe to leave uninstalled otherwise, see libs/llm_gateway/client.py)
+langfuse==3.6.1
+
+# Dev / test
+pytest==8.3.3
+pytest-mock==3.14.0
+httpx==0.27.2
+
+# ReAct Coder's lint_code tool (optional — ast.parse() syntax-check always
+# runs even without this; pyflakes adds real lint warnings on top)
+pyflakes==3.2.0
