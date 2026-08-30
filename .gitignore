@@ -48,7 +48,8 @@ dmypy.json
 # ─── Environment / Secrets ────────────────────────────────────────────────────
 .env
 .env.*
-!.env.example          # keep the example file committed
+!.env.example
+!**/.env.example
 
 # ─── Node / Frontend ──────────────────────────────────────────────────────────
 node_modules/
