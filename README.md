@@ -215,4 +215,6 @@ Set `LANGFUSE_PUBLIC_KEY` and `LANGFUSE_SECRET_KEY` in `.env`. Every run will ge
 
 ## License
 
-MIT
+Copyright © 2026 rambahal371. All rights reserved.
+
+This code is proprietary and confidential. Unauthorized copying, distribution, or use of this project, via any medium, is strictly prohibited.
